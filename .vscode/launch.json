@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Start VidiAI Server",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "program": "${workspaceFolder}/backend/server.js",
+            "serverReadyAction": {
+                "pattern": "Running at: (https?://localhost:[0-9]+)",
+                "uriFormat": "%s",
+                "action": "openExternally"
+            },
+            "console": "integratedTerminal"
+        }
+    ]
+}
